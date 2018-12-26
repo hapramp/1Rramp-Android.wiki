@@ -1,5 +1,13 @@
 ## 1.1 Release Notes
 
+### Version 0.1.0
+:date: November 01, 2018
+
+#### New
+- Create and host contests
+
+-----
+
 ### Version 0.0.19
 :date: October 22, 2018
 
